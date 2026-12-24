@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Tasks | Todo Application</title>
+</head>
+<body>
+  <div class="container">
+
+    <!-- Header -->
+    <header class="app-header">
+      <p class="app-label">Todo Application</p>
+      <h1>My Daily Tasks</h1>
+      <p class="app-subtitle">Organize your day, set priorities and track your progress.</p>
+    </header>
+
+    <main>
+      <!-- Add Task Form -->
+      <section class="card" aria-labelledby="add-task-heading">
+        <h2 id="add-task-heading">Add a New Task</h2>
+        <form class="task-form" action="#" method="get">
+          <div class="form-group task-title-group">
+            <label for="task-title">Task Title</label>
+            <input type="text" id="task-title" name="task-title"
+                   placeholder="e.g. Complete HTML assignment">
+          </div>
+          <div class="form-group">
+            <label for="due-date">Due Date</label>
+            <input type="date" id="due-date" name="due-date">
+          </div>
+          <div class="form-group">
+            <label for="priority">Priority</label>
+            <select id="priority" name="priority">
+              <option value="low">Low</option>
+              <option value="medium" selected>Medium</option>
+              <option value="high">High</option>
+            </select>
+          </div>
+          <button type="submit" class="add-btn">Add Task</button>
+        </form>
+      </section>
+
+      <!-- Filter Buttons -->
+      <section class="card" aria-labelledby="task-list-heading">
+        <div class="list-header">
+          <h2 id="task-list-heading">Task List</h2>
+          <nav class="filters" aria-label="Filter tasks">
+            <button type="button" class="filter-btn active">All (6)</button>
+            <button type="button" class="filter-btn">Active (4)</button>
+            <button type="button" class="filter-btn">Completed (2)</button>
+          </nav>
+        </div>
+
+        <!-- Sample Tasks -->
+        <ul class="task-list">
+          <li class="task-item">
+            <input type="checkbox" id="task-1">
+            <div class="task-info">
+              <label class="task-title" for="task-1">Complete DigiSkills HTML exercise</label>
+              <p class="task-meta">Due: <time datetime="2026-12-28">28 Dec 2026</time></p>
+            </div>
+            <span class="priority high">High</span>
+            <div class="task-actions">
+              <button type="button" class="edit-btn">Edit</button>
+              <button type="button" class="delete-btn">Delete</button>
+            </div>
+          </li>
+          <li class="task-item">
+            <input type="checkbox" id="task-2">
+            <div class="task-info">
+              <label class="task-title" for="task-2">Revise CSS Flexbox and Grid notes</label>
+              <p class="task-meta">Due: <time datetime="2026-12-29">29 Dec 2026</time></p>
+            </div>
+            <span class="priority medium">Medium</span>
+            <div class="task-actions">
+              <button type="button" class="edit-btn">Edit</button>
+              <button type="button" class="delete-btn">Delete</button>
+            </div>
+          </li>
+          <li class="task-item">
+            <input type="checkbox" id="task-3">
+            <div class="task-info">
+              <label class="task-title" for="task-3">Practice JavaScript basics for 30 minutes</label>
+              <p class="task-meta">Due: <time datetime="2026-12-30">30 Dec 2026</time></p>
+            </div>
+            <span class="priority medium">Medium</span>
+            <div class="task-actions">
+              <button type="button" class="edit-btn">Edit</button>
+              <button type="button" class="delete-btn">Delete</button>
+            </div>
+          </li>
+          <li class="task-item completed">
+            <input type="checkbox" id="task-4" checked>
+            <div class="task-info">
+              <label class="task-title" for="task-4">Update GitHub portfolio README</label>
+              <p class="task-meta">Due: <time datetime="2026-12-31">31 Dec 2026</time></p>
+            </div>
+            <span class="priority low">Low</span>
+            <div class="task-actions">
+              <button type="button" class="edit-btn">Edit</button>
+              <button type="button" class="delete-btn">Delete</button>
+            </div>
+          </li>
+          <li class="task-item">
+            <input type="checkbox" id="task-5">
+            <div class="task-info">
+              <label class="task-title" for="task-5">Prepare MERN course quiz notes</label>
+              <p class="task-meta">Due: <time datetime="2027-01-01">01 Jan 2027</time></p>
+            </div>
+            <span class="priority high">High</span>
+            <div class="task-actions">
+              <button type="button" class="edit-btn">Edit</button>
+              <button type="button" class="delete-btn">Delete</button>
+            </div>
+          </li>
+          <li class="task-item completed">
+            <input type="checkbox" id="task-6" checked>
+            <div class="task-info">
+              <label class="task-title" for="task-6">Organize study files and folders</label>
+              <p class="task-meta">Due: <time datetime="2026-12-27">27 Dec 2026</time></p>
+            </div>
+            <span class="priority low">Low</span>
+            <div class="task-actions">
+              <button type="button" class="edit-btn">Edit</button>
+              <button type="button" class="delete-btn">Delete</button>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- Footer / Credits -->
+    <footer class="app-footer">
+      <p>&copy; 2026 Hafiz Enam. All Rights Reserved.</p>
+      <p class="credits">
+        <strong>Credits:</strong>
+        Technologies: HTML5, CSS3 (Flexbox, Grid, Media Queries) |
+        Fonts: Arial, Helvetica, sans-serif |
+        Designed and Developed By Hafiz Enam
+      </p>
+    </footer>
+
+  </div>
+</body>
+</html>
